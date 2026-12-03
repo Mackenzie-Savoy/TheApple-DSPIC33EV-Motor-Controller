@@ -1,0 +1,81 @@
+(footprint "5.5mm bullet connector"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -3.45 0)
+		(layer "F.SilkS")
+		(uuid "0f4598b8-01fc-48bc-a13c-c3adf4cfbb7b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "5.5mm bullet connector"
+		(at 0 3.45 0)
+		(layer "F.Fab")
+		(uuid "067dd332-faf4-45dd-8772-54f9146a5ca7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f0981d79-a7e5-48c6-a0f4-6278b74bdfe3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "54eddb2d-22cc-4ac1-b8eb-03062f3a4766")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(pad "1" thru_hole circle
+		(at -8.5 0)
+		(size 5.5 5.5)
+		(drill 4.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 90)
+		(uuid "63c6b12a-4cb4-4ba6-8188-8c684965bf9f")
+	)
+	(pad "2" thru_hole circle
+		(at 0 0)
+		(size 5.5 5.5)
+		(drill 4.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 90)
+		(uuid "4bbbfb85-348a-4c36-9041-a98bdc7b2700")
+	)
+	(pad "3" thru_hole circle
+		(at 8.5 0)
+		(size 5.5 5.5)
+		(drill 4.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 90)
+		(uuid "64a27ed9-b58c-46b7-81ad-0f316679ae27")
+	)
+	(embedded_fonts no)
+)

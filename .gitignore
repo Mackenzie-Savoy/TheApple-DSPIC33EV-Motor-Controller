@@ -1,0 +1,34 @@
+# KiCad local history (its own git repo) and backups
+.history/
+*-backups/
+_autosave-*
+*.bak
+*-bak
+
+# Lock files
+*.lck
+~*.lck
+
+# Per-user settings and caches
+*.kicad_prl
+fp-info-cache
+*.kicad_sym.lck
+
+# Generated reports
+*.rpt
+*-drc.json
+*-erc.json
+pcb_import_report.txt
+
+# Altium library copies used only for the import (originals are tracked at the repo root)
+*.PcbLib
+*.SchLib
+
+# Fabrication / plot output
+gerbers/
+fab/
+plots/
+production/
+*.gbr
+*.drl
+*.pos

@@ -1,0 +1,132 @@
+(footprint "63ZLH820MEFC18X20"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "820 µF 63 V Aluminum Electrolytic Capacitors Radial, Can - 10000 Hrs @ 105°C")
+	(property "Reference" "REF**"
+		(at -0.00008 -10.22492 0)
+		(layer "F.SilkS")
+		(uuid "2a98d449-1096-4365-a18d-7c2f7af5d783")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "63ZLH820MEFC18X20"
+		(at -0.00008 10.22508 0)
+		(layer "F.Fab")
+		(uuid "70f00fa1-6f76-4e2b-ab32-0ce02b385c5a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2f7525ab-5937-4875-af9a-26faec320250")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ba686e4e-897e-4408-8831-23726c48dc23")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_circle
+		(center -0.00008 0.00008)
+		(end -0.00008 -9)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "8ab24b20-9f39-4b0f-9e02-977032ce21a2")
+	)
+	(fp_poly
+		(pts
+			(xy 4.74999 -7.64441) (xy 4.75 7.64444) (xy 5.07343 7.44347) (xy 5.68402 6.98833) (xy 6.25399 6.48325)
+			(xy 6.77926 5.93182) (xy 7.25607 5.338) (xy 7.68103 4.70602) (xy 8.05108 4.04041) (xy 8.36359 3.34592)
+			(xy 8.61631 2.62752) (xy 8.80746 1.89033) (xy 8.93565 1.13964) (xy 8.99997 0.38079) (xy 8.99997 0.00001)
+			(xy 8.99997 -0.38077) (xy 8.93565 -1.13961) (xy 8.80746 -1.89031) (xy 8.61632 -2.62749) (xy 8.36359 -3.3459)
+			(xy 8.05108 -4.04039) (xy 7.68102 -4.706) (xy 7.25607 -5.33798) (xy 6.77926 -5.9318) (xy 6.25398 -6.48323)
+			(xy 5.68401 -6.98831) (xy 5.07341 -7.44345) (xy 4.74998 -7.64441)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "2e78a01c-3e57-493f-ad6f-5ea32a5e4bd4")
+	)
+	(fp_line
+		(start -0.50008 0.00008)
+		(end 0.49992 0.00008)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "User.15")
+		(uuid "3f275957-b538-4ae0-bab2-ea78ba615233")
+	)
+	(fp_line
+		(start -0.00008 0.50008)
+		(end -0.00008 -0.49992)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "User.15")
+		(uuid "85ddcf23-5bed-4338-86e4-babad180b899")
+	)
+	(fp_circle
+		(center -0.00008 0.00008)
+		(end -0.00008 -9.49992)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "User.15")
+		(uuid "87d90001-4560-4d05-82d7-aed74c30f065")
+	)
+	(pad "1" thru_hole circle
+		(at -3.75 0)
+		(size 1.8 1.8)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 90)
+		(uuid "1cc53b6e-e963-442e-8309-672598d8b7d4")
+	)
+	(pad "2" thru_hole circle
+		(at 3.75 0)
+		(size 1.8 1.8)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 90)
+		(uuid "15f1584c-a2e8-435c-b197-4af9e9dc901e")
+	)
+	(embedded_fonts no)
+)
