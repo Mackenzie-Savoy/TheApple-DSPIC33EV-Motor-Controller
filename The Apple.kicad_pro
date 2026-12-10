@@ -70,7 +70,28 @@
         }
       },
       "diff_pair_dimensions": [],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "unconnected_items|109118600|129006600|F.Cu|4|95a44c81-0c0b-4eb6-a142-8df92c37857b|4d3eb88c-ba31-4849-a681-a1f45d1e16aa",
+          ""
+        ],
+        [
+          "unconnected_items|130835600|129006600|F.Cu|4|4d3eb88c-ba31-4849-a681-a1f45d1e16aa|5436afdf-438e-4afb-a6c3-e3045feba195",
+          ""
+        ],
+        [
+          "unconnected_items|130835600|81000600|F.Cu|4|5436afdf-438e-4afb-a6c3-e3045feba195|1f784e42-1faa-4cb2-87b5-f651aeebf65f",
+          ""
+        ],
+        [
+          "unconnected_items|185826600|129006600|F.Cu|4|0a2401e4-5ec1-4e69-8c2d-175081b9808b|b565c1fb-e349-40e0-9db0-9a3920613b2d",
+          ""
+        ],
+        [
+          "unconnected_items|185826600|81000600|F.Cu|4|b565c1fb-e349-40e0-9db0-9a3920613b2d|5436afdf-438e-4afb-a6c3-e3045feba195",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -140,11 +161,11 @@
       },
       "rules": {
         "max_error": 0.005,
-        "min_clearance": 0.0,
-        "min_connection": 0.0,
-        "min_copper_edge_clearance": 0.5,
+        "min_clearance": 0.1,
+        "min_connection": 0.127,
+        "min_copper_edge_clearance": 0.2,
         "min_groove_width": 0.0,
-        "min_hole_clearance": 0.25,
+        "min_hole_clearance": 0.2,
         "min_hole_to_hole": 0.25,
         "min_microvia_diameter": 0.2,
         "min_microvia_drill": 0.1,
@@ -153,8 +174,8 @@
         "min_text_height": 0.8,
         "min_text_thickness": 0.08,
         "min_through_hole_diameter": 0.3,
-        "min_track_width": 0.2,
-        "min_via_annular_width": 0.1,
+        "min_track_width": 0.127,
+        "min_via_annular_width": 0.15,
         "min_via_diameter": 0.5,
         "solder_mask_to_copper_clearance": 0.0,
         "use_height_for_length_calcs": true
@@ -495,7 +516,7 @@
     "classes": [
       {
         "bus_width": 12,
-        "clearance": 0.2,
+        "clearance": 0.1524,
         "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
@@ -514,7 +535,7 @@
       },
       {
         "bus_width": 12,
-        "clearance": 0.2,
+        "clearance": 0.1524,
         "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
@@ -533,7 +554,7 @@
       },
       {
         "bus_width": 12,
-        "clearance": 0.2,
+        "clearance": 0.1524,
         "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
@@ -552,7 +573,7 @@
       },
       {
         "bus_width": 12,
-        "clearance": 0.2,
+        "clearance": 0.1524,
         "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
@@ -606,7 +627,7 @@
       },
       {
         "netclass": "ISOGND",
-        "pattern": "NetR3_2"
+        "pattern": "Net-(U7-RS)"
       },
       {
         "netclass": "INV_PWM",
@@ -771,39 +792,18 @@
     "top_level_sheets": [
       {
         "filename": "The Apple.kicad_sch",
-        "name": "Buck Regulators",
-        "uuid": "f69b7f42-6e0f-4882-9f51-2c909fbe452e"
-      },
-      {
-        "filename": "CAN TRx and Connector.kicad_sch",
-        "name": "CAN TRx and Connector",
-        "uuid": "1ae8d071-5826-4089-95c4-b801caae07a6"
-      },
-      {
-        "filename": "Inverter.kicad_sch",
-        "name": "Inverter",
-        "uuid": "e76a613d-9058-4ebf-882f-691e4fe7aac2"
-      },
-      {
-        "filename": "Microcontroller.kicad_sch",
-        "name": "Microcontroller",
-        "uuid": "97f73776-6855-4d35-a67d-2c542a8ae74f"
-      },
-      {
-        "filename": "Mid Current Sens.kicad_sch",
-        "name": "Mid Current Sens",
-        "uuid": "85b9ab90-e602-446f-854c-8d8cf3ff7fad"
-      },
-      {
-        "filename": "Mounting Holes and Terminals.kicad_sch",
-        "name": "Mounting Holes and Terminals",
-        "uuid": "61c6bcdd-f3b4-4b3c-bdcb-6b7c16510db8"
+        "name": "The Apple",
+        "uuid": "65a76490-fb9a-4e40-a116-21343a510291"
       }
     ],
-    "used_designators": "",
+    "used_designators": "#PWR1-98",
     "variants": []
   },
   "sheets": [
+    [
+      "65a76490-fb9a-4e40-a116-21343a510291",
+      "The Apple"
+    ],
     [
       "f69b7f42-6e0f-4882-9f51-2c909fbe452e",
       "Buck Regulators"

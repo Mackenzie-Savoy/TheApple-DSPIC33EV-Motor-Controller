@@ -32,3 +32,16 @@ production/
 *.gbr
 *.drl
 *.pos
+
+# KiBot / CI outputs (published as workflow artifacts and release zips)
+Reports/
+Schematic/
+Fabrication/
+Assembly/
+3D_model/
+odb/
+*.zip
+
+# Local safety backups
+_pre_*_backup_*/
+_restore_backup_*/

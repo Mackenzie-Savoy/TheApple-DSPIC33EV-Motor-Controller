@@ -1,0 +1,122 @@
+# KiCad CI/CD: GitHub Actions port of the waveshaper/h7s3l8-breakout GitLab pipeline.
+#   check    -> KiBot preflight (ERC + DRC, zone-fill check)      -> Reports/
+#   generate -> schematic / fabrication / assembly / 3D / ODB++     -> one artifact each
+#   release  -> on a tag: zip everything and attach it to a GitHub Release
+name: KiBot
+
+on:
+  push:
+    branches: ['**']
+    # path filters apply to branch pushes only; tag pushes always run
+    paths:
+      - '**.kicad_sch'
+      - '**.kicad_pcb'
+      - '**.kicad_pro'
+      - '**.kicad_dru'
+      - '**.kicad_mod'
+      - '**.kicad_sym'
+      - 'fp-lib-table'
+      - 'sym-lib-table'
+      - '.github/workflows/kibot.yml'
+      - '*.kiplot.yaml'
+    tags: ['**']
+  pull_request:
+    paths:
+      - '**.kicad_sch'
+      - '**.kicad_pcb'
+      - '**.kicad_pro'
+      - '**.kicad_dru'
+      - '**.kicad_mod'
+      - '**.kicad_sym'
+      - 'fp-lib-table'
+      - 'sym-lib-table'
+      - '.github/workflows/kibot.yml'
+      - '*.kiplot.yaml'
+  workflow_dispatch:
+
+concurrency:
+  group: kibot-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  rules-check:
+    runs-on: ubuntu-latest
+    container: ghcr.io/inti-cmnb/kicad10_auto_full:latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0        # tags/history for GIT_TAG, GIT_HASH, GIT_DATE
+          submodules: recursive
+      - name: Prepare container
+        run: |
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
+          mkdir -p /root/.cache/kicad/10.0/embed/ "$HOME/.cache/kicad/10.0/embed/"
+      - name: ERC / DRC
+        run: kibot -d Reports -i
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: Reports
+          path: Reports/
+
+  generate:
+    needs: rules-check
+    runs-on: ubuntu-latest
+    container: ghcr.io/inti-cmnb/kicad10_auto_full:latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - dir: Schematic
+            targets: print_sch
+          - dir: Fabrication
+            targets: gerbers drills print_fabrication
+          - dir: Assembly
+            targets: print_assembly pnp bom
+          - dir: 3D_model
+            targets: 3d_model
+          - dir: odb
+            targets: odb
+    name: ${{ matrix.dir }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          submodules: recursive
+      - name: Prepare container
+        run: |
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
+          mkdir -p /root/.cache/kicad/10.0/embed/ "$HOME/.cache/kicad/10.0/embed/"
+      - name: Generate ${{ matrix.dir }}
+        # -s drc,erc: already checked in rules-check
+        run: kibot -d ${{ matrix.dir }} -s drc,erc ${{ matrix.targets }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ${{ matrix.dir }}
+          path: ${{ matrix.dir }}/
+
+  release:
+    if: startsWith(github.ref, 'refs/tags/')
+    needs: [rules-check, generate]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: out
+      - name: Zip outputs
+        id: zip
+        run: |
+          name="${GITHUB_REPOSITORY#*/}-${GITHUB_REF_NAME}.zip"
+          (cd out && zip -r "../$name" Reports Schematic 3D_model Fabrication Assembly odb)
+          echo "file=$name" >> "$GITHUB_OUTPUT"
+      - name: Create GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" "${{ steps.zip.outputs.file }}" \
+            --repo "$GITHUB_REPOSITORY" \
+            --title "Release $GITHUB_REF_NAME" \
+            --notes "Released by GitHub Actions KiBot pipeline"

@@ -1251,6 +1251,18 @@
 			(embedded_fonts no)
 		)
 	)
+	(no_connect
+		(at 93.98 95.25)
+		(uuid "0a400151-047a-48ce-8f6f-77c1bd7ea732")
+	)
+	(no_connect
+		(at 187.96 90.17)
+		(uuid "232f76be-dc0c-4555-a9a4-d0c9a2b597f3")
+	)
+	(no_connect
+		(at 187.96 92.71)
+		(uuid "8388b0db-ad7f-4f6a-ae7a-a6a5eea09f20")
+	)
 	(junction
 		(at 170.18 87.63)
 		(diameter 0)
@@ -1734,7 +1746,7 @@
 		)
 		(instances
 			(project "The Apple"
-				(path "/1ae8d071-5826-4089-95c4-b801caae07a6"
+				(path "/65a76490-fb9a-4e40-a116-21343a510291/1ae8d071-5826-4089-95c4-b801caae07a6"
 					(reference "#PWR?")
 					(unit 1)
 				)
@@ -1852,7 +1864,7 @@
 		)
 		(instances
 			(project "The Apple"
-				(path "/1ae8d071-5826-4089-95c4-b801caae07a6"
+				(path "/65a76490-fb9a-4e40-a116-21343a510291/1ae8d071-5826-4089-95c4-b801caae07a6"
 					(reference "R3")
 					(unit 1)
 				)
@@ -1926,7 +1938,7 @@
 		)
 		(instances
 			(project "The Apple"
-				(path "/1ae8d071-5826-4089-95c4-b801caae07a6"
+				(path "/65a76490-fb9a-4e40-a116-21343a510291/1ae8d071-5826-4089-95c4-b801caae07a6"
 					(reference "#PWR?")
 					(unit 1)
 				)
@@ -2026,7 +2038,7 @@
 		)
 		(instances
 			(project "The Apple"
-				(path "/1ae8d071-5826-4089-95c4-b801caae07a6"
+				(path "/65a76490-fb9a-4e40-a116-21343a510291/1ae8d071-5826-4089-95c4-b801caae07a6"
 					(reference "U7")
 					(unit 1)
 				)
@@ -2100,7 +2112,7 @@
 		)
 		(instances
 			(project "The Apple"
-				(path "/1ae8d071-5826-4089-95c4-b801caae07a6"
+				(path "/65a76490-fb9a-4e40-a116-21343a510291/1ae8d071-5826-4089-95c4-b801caae07a6"
 					(reference "#PWR?")
 					(unit 1)
 				)
@@ -2218,7 +2230,7 @@
 		)
 		(instances
 			(project "The Apple"
-				(path "/1ae8d071-5826-4089-95c4-b801caae07a6"
+				(path "/65a76490-fb9a-4e40-a116-21343a510291/1ae8d071-5826-4089-95c4-b801caae07a6"
 					(reference "C19")
 					(unit 1)
 				)
@@ -2292,7 +2304,7 @@
 		)
 		(instances
 			(project "The Apple"
-				(path "/1ae8d071-5826-4089-95c4-b801caae07a6"
+				(path "/65a76490-fb9a-4e40-a116-21343a510291/1ae8d071-5826-4089-95c4-b801caae07a6"
 					(reference "#PWR?")
 					(unit 1)
 				)
@@ -2415,7 +2427,7 @@
 		)
 		(instances
 			(project "The Apple"
-				(path "/1ae8d071-5826-4089-95c4-b801caae07a6"
+				(path "/65a76490-fb9a-4e40-a116-21343a510291/1ae8d071-5826-4089-95c4-b801caae07a6"
 					(reference "J1")
 					(unit 1)
 				)
@@ -2489,16 +2501,11 @@
 		)
 		(instances
 			(project "The Apple"
-				(path "/1ae8d071-5826-4089-95c4-b801caae07a6"
+				(path "/65a76490-fb9a-4e40-a116-21343a510291/1ae8d071-5826-4089-95c4-b801caae07a6"
 					(reference "#PWR?")
 					(unit 1)
 				)
 			)
-		)
-	)
-	(sheet_instances
-		(path "/"
-			(page "2")
 		)
 	)
 )

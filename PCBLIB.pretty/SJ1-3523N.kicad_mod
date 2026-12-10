@@ -396,7 +396,7 @@
 	)
 	(pad "" np_thru_hole circle
 		(at -2.5 -5)
-		(size 0 0)
+		(size 1.2 1.2)
 		(drill 1.2)
 		(layers "*.Cu" "*.Mask")
 		(thermal_bridge_angle 90)
@@ -404,7 +404,7 @@
 	)
 	(pad "" np_thru_hole circle
 		(at -2.5 5)
-		(size 0 0)
+		(size 1.2 1.2)
 		(drill 1.2)
 		(layers "*.Cu" "*.Mask")
 		(thermal_bridge_angle 90)
@@ -412,7 +412,7 @@
 	)
 	(pad "" np_thru_hole circle
 		(at 0 -5)
-		(size 0 0)
+		(size 1.2 1.2)
 		(drill 1.2)
 		(layers "*.Cu" "*.Mask")
 		(thermal_bridge_angle 90)
@@ -420,7 +420,7 @@
 	)
 	(pad "" np_thru_hole circle
 		(at 0 5)
-		(size 0 0)
+		(size 1.2 1.2)
 		(drill 1.2)
 		(layers "*.Cu" "*.Mask")
 		(thermal_bridge_angle 90)
@@ -428,7 +428,7 @@
 	)
 	(pad "" np_thru_hole circle
 		(at 5 0)
-		(size 0 0)
+		(size 1.2 1.2)
 		(drill 1.2)
 		(layers "*.Cu" "*.Mask")
 		(thermal_bridge_angle 90)

@@ -1,0 +1,48 @@
+(version 1)
+# JLCPCB fabrication limits, 4-layer, 1 oz outer / 0.5 oz inner, standard pricing.
+# Source: https://jlcpcb.com/capabilities/pcb-capabilities (checked 2026-12-10).
+# Board Setup > Constraints holds the general minimums (clearance 0.1, track 0.127,
+# edge 0.2, via drill 0.3, via annular 0.15). These rules add what it cannot express.
+# NOTE: layer names must be this board's canonical names (F.SilkS, not F.Silkscreen);
+# an unknown layer or property makes KiCad silently ignore this whole file.
+
+(rule "JLC: PTH pad annular ring >= 0.15 mm"
+	(constraint annular_width (min 0.15mm))
+	(condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole'"))
+
+(rule "JLC: NPTH drill >= 0.5 mm"
+	(constraint hole_size (min 0.5mm))
+	(condition "A.Type == 'Pad' && A.Pad_Type == 'NPTH, mechanical'"))
+
+(rule "JLC: PTH pad to PTH pad hole spacing >= 0.45 mm"
+	(constraint hole_to_hole (min 0.45mm))
+	(condition "A.Type == 'Pad' && B.Type == 'Pad' && A.Pad_Type == 'Through-hole' && B.Pad_Type == 'Through-hole' && A.Net != B.Net"))
+
+(rule "JLC: inner-layer copper to PTH hole >= 0.3 mm"
+	(layer inner)
+	(constraint hole_clearance (min 0.3mm))
+	(condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole'"))
+
+(rule "JLC: top silkscreen text height >= 1.0 mm"
+	(layer "F.SilkS")
+	(severity warning)
+	(constraint text_height (min 1.0mm)))
+
+(rule "JLC: bottom silkscreen text height >= 1.0 mm"
+	(layer "B.SilkS")
+	(severity warning)
+	(constraint text_height (min 1.0mm)))
+
+(rule "JLC: top silkscreen text stroke >= 0.15 mm"
+	(layer "F.SilkS")
+	(severity warning)
+	(constraint text_thickness (min 0.15mm)))
+
+(rule "JLC: bottom silkscreen text stroke >= 0.15 mm"
+	(layer "B.SilkS")
+	(severity warning)
+	(constraint text_thickness (min 0.15mm)))
+
+(rule "Copper pours 0.3 mm from board edge"
+	(constraint edge_clearance (min 0.3mm))
+	(condition "A.Type == 'Zone'"))

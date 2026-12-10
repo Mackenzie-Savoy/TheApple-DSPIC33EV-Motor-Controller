@@ -4566,6 +4566,14 @@
 			(embedded_fonts no)
 		)
 	)
+	(no_connect
+		(at 45.72 133.35)
+		(uuid "2b05c4c0-37fd-4e67-901c-2abd5531b2d1")
+	)
+	(no_connect
+		(at 45.72 138.43)
+		(uuid "e5b49911-8a6c-4a1a-b0d6-0c90d5d238cf")
+	)
 	(junction
 		(at 163.83 34.29)
 		(diameter 0)
@@ -6782,7 +6790,7 @@
 		)
 		(instances
 			(project "The Apple"
-				(path "/97f73776-6855-4d35-a67d-2c542a8ae74f"
+				(path "/65a76490-fb9a-4e40-a116-21343a510291/97f73776-6855-4d35-a67d-2c542a8ae74f"
 					(reference "L1")
 					(unit 1)
 				)
@@ -6899,7 +6907,7 @@
 		)
 		(instances
 			(project "The Apple"
-				(path "/97f73776-6855-4d35-a67d-2c542a8ae74f"
+				(path "/65a76490-fb9a-4e40-a116-21343a510291/97f73776-6855-4d35-a67d-2c542a8ae74f"
 					(reference "C13")
 					(unit 1)
 				)
@@ -7016,7 +7024,7 @@
 		)
 		(instances
 			(project "The Apple"
-				(path "/97f73776-6855-4d35-a67d-2c542a8ae74f"
+				(path "/65a76490-fb9a-4e40-a116-21343a510291/97f73776-6855-4d35-a67d-2c542a8ae74f"
 					(reference "C9")
 					(unit 1)
 				)
@@ -7133,7 +7141,7 @@
 		)
 		(instances
 			(project "The Apple"
-				(path "/97f73776-6855-4d35-a67d-2c542a8ae74f"
+				(path "/65a76490-fb9a-4e40-a116-21343a510291/97f73776-6855-4d35-a67d-2c542a8ae74f"
 					(reference "C10")
 					(unit 1)
 				)
@@ -7207,7 +7215,7 @@
 		)
 		(instances
 			(project "The Apple"
-				(path "/97f73776-6855-4d35-a67d-2c542a8ae74f"
+				(path "/65a76490-fb9a-4e40-a116-21343a510291/97f73776-6855-4d35-a67d-2c542a8ae74f"
 					(reference "#PWR?")
 					(unit 1)
 				)
@@ -7281,7 +7289,7 @@
 		)
 		(instances
 			(project "The Apple"
-				(path "/97f73776-6855-4d35-a67d-2c542a8ae74f"
+				(path "/65a76490-fb9a-4e40-a116-21343a510291/97f73776-6855-4d35-a67d-2c542a8ae74f"
 					(reference "#PWR?")
 					(unit 1)
 				)
@@ -7387,7 +7395,7 @@
 		)
 		(instances
 			(project "The Apple"
-				(path "/97f73776-6855-4d35-a67d-2c542a8ae74f"
+				(path "/65a76490-fb9a-4e40-a116-21343a510291/97f73776-6855-4d35-a67d-2c542a8ae74f"
 					(reference "D2")
 					(unit 1)
 				)
@@ -7504,7 +7512,7 @@
 		)
 		(instances
 			(project "The Apple"
-				(path "/97f73776-6855-4d35-a67d-2c542a8ae74f"
+				(path "/65a76490-fb9a-4e40-a116-21343a510291/97f73776-6855-4d35-a67d-2c542a8ae74f"
 					(reference "C37")
 					(unit 1)
 				)
@@ -7622,7 +7630,7 @@
 		)
 		(instances
 			(project "The Apple"
-				(path "/97f73776-6855-4d35-a67d-2c542a8ae74f"
+				(path "/65a76490-fb9a-4e40-a116-21343a510291/97f73776-6855-4d35-a67d-2c542a8ae74f"
 					(reference "C14")
 					(unit 1)
 				)
@@ -7696,7 +7704,7 @@
 		)
 		(instances
 			(project "The Apple"
-				(path "/97f73776-6855-4d35-a67d-2c542a8ae74f"
+				(path "/65a76490-fb9a-4e40-a116-21343a510291/97f73776-6855-4d35-a67d-2c542a8ae74f"
 					(reference "#PWR?")
 					(unit 1)
 				)
@@ -7820,7 +7828,7 @@
 		)
 		(instances
 			(project "The Apple"
-				(path "/97f73776-6855-4d35-a67d-2c542a8ae74f"
+				(path "/65a76490-fb9a-4e40-a116-21343a510291/97f73776-6855-4d35-a67d-2c542a8ae74f"
 					(reference "U5")
 					(unit 1)
 				)
@@ -7926,7 +7934,7 @@
 		)
 		(instances
 			(project "The Apple"
-				(path "/97f73776-6855-4d35-a67d-2c542a8ae74f"
+				(path "/65a76490-fb9a-4e40-a116-21343a510291/97f73776-6855-4d35-a67d-2c542a8ae74f"
 					(reference "D3")
 					(unit 1)
 				)
@@ -8019,7 +8027,7 @@
 		)
 		(instances
 			(project "The Apple"
-				(path "/97f73776-6855-4d35-a67d-2c542a8ae74f"
+				(path "/65a76490-fb9a-4e40-a116-21343a510291/97f73776-6855-4d35-a67d-2c542a8ae74f"
 					(reference "R21")
 					(unit 1)
 				)
@@ -8093,7 +8101,7 @@
 		)
 		(instances
 			(project "The Apple"
-				(path "/97f73776-6855-4d35-a67d-2c542a8ae74f"
+				(path "/65a76490-fb9a-4e40-a116-21343a510291/97f73776-6855-4d35-a67d-2c542a8ae74f"
 					(reference "#PWR?")
 					(unit 1)
 				)
@@ -8167,7 +8175,7 @@
 		)
 		(instances
 			(project "The Apple"
-				(path "/97f73776-6855-4d35-a67d-2c542a8ae74f"
+				(path "/65a76490-fb9a-4e40-a116-21343a510291/97f73776-6855-4d35-a67d-2c542a8ae74f"
 					(reference "#PWR?")
 					(unit 1)
 				)
@@ -8284,7 +8292,7 @@
 		)
 		(instances
 			(project "The Apple"
-				(path "/97f73776-6855-4d35-a67d-2c542a8ae74f"
+				(path "/65a76490-fb9a-4e40-a116-21343a510291/97f73776-6855-4d35-a67d-2c542a8ae74f"
 					(reference "J2")
 					(unit 1)
 				)
@@ -8401,7 +8409,7 @@
 		)
 		(instances
 			(project "The Apple"
-				(path "/97f73776-6855-4d35-a67d-2c542a8ae74f"
+				(path "/65a76490-fb9a-4e40-a116-21343a510291/97f73776-6855-4d35-a67d-2c542a8ae74f"
 					(reference "C38")
 					(unit 1)
 				)
@@ -8518,7 +8526,7 @@
 		)
 		(instances
 			(project "The Apple"
-				(path "/97f73776-6855-4d35-a67d-2c542a8ae74f"
+				(path "/65a76490-fb9a-4e40-a116-21343a510291/97f73776-6855-4d35-a67d-2c542a8ae74f"
 					(reference "C7")
 					(unit 1)
 				)
@@ -8728,7 +8736,7 @@
 		)
 		(instances
 			(project "The Apple"
-				(path "/97f73776-6855-4d35-a67d-2c542a8ae74f"
+				(path "/65a76490-fb9a-4e40-a116-21343a510291/97f73776-6855-4d35-a67d-2c542a8ae74f"
 					(reference "U4")
 					(unit 2)
 				)
@@ -8845,7 +8853,7 @@
 		)
 		(instances
 			(project "The Apple"
-				(path "/97f73776-6855-4d35-a67d-2c542a8ae74f"
+				(path "/65a76490-fb9a-4e40-a116-21343a510291/97f73776-6855-4d35-a67d-2c542a8ae74f"
 					(reference "R18")
 					(unit 1)
 				)
@@ -8919,7 +8927,7 @@
 		)
 		(instances
 			(project "The Apple"
-				(path "/97f73776-6855-4d35-a67d-2c542a8ae74f"
+				(path "/65a76490-fb9a-4e40-a116-21343a510291/97f73776-6855-4d35-a67d-2c542a8ae74f"
 					(reference "#PWR?")
 					(unit 1)
 				)
@@ -9036,7 +9044,7 @@
 		)
 		(instances
 			(project "The Apple"
-				(path "/97f73776-6855-4d35-a67d-2c542a8ae74f"
+				(path "/65a76490-fb9a-4e40-a116-21343a510291/97f73776-6855-4d35-a67d-2c542a8ae74f"
 					(reference "R13")
 					(unit 1)
 				)
@@ -9153,7 +9161,7 @@
 		)
 		(instances
 			(project "The Apple"
-				(path "/97f73776-6855-4d35-a67d-2c542a8ae74f"
+				(path "/65a76490-fb9a-4e40-a116-21343a510291/97f73776-6855-4d35-a67d-2c542a8ae74f"
 					(reference "C11")
 					(unit 1)
 				)
@@ -9271,7 +9279,7 @@
 		)
 		(instances
 			(project "The Apple"
-				(path "/97f73776-6855-4d35-a67d-2c542a8ae74f"
+				(path "/65a76490-fb9a-4e40-a116-21343a510291/97f73776-6855-4d35-a67d-2c542a8ae74f"
 					(reference "C15")
 					(unit 1)
 				)
@@ -9481,7 +9489,7 @@
 		)
 		(instances
 			(project "The Apple"
-				(path "/97f73776-6855-4d35-a67d-2c542a8ae74f"
+				(path "/65a76490-fb9a-4e40-a116-21343a510291/97f73776-6855-4d35-a67d-2c542a8ae74f"
 					(reference "U4")
 					(unit 1)
 				)
@@ -9555,7 +9563,7 @@
 		)
 		(instances
 			(project "The Apple"
-				(path "/97f73776-6855-4d35-a67d-2c542a8ae74f"
+				(path "/65a76490-fb9a-4e40-a116-21343a510291/97f73776-6855-4d35-a67d-2c542a8ae74f"
 					(reference "#PWR?")
 					(unit 1)
 				)
@@ -9629,7 +9637,7 @@
 		)
 		(instances
 			(project "The Apple"
-				(path "/97f73776-6855-4d35-a67d-2c542a8ae74f"
+				(path "/65a76490-fb9a-4e40-a116-21343a510291/97f73776-6855-4d35-a67d-2c542a8ae74f"
 					(reference "#PWR?")
 					(unit 1)
 				)
@@ -9746,7 +9754,7 @@
 		)
 		(instances
 			(project "The Apple"
-				(path "/97f73776-6855-4d35-a67d-2c542a8ae74f"
+				(path "/65a76490-fb9a-4e40-a116-21343a510291/97f73776-6855-4d35-a67d-2c542a8ae74f"
 					(reference "Y1")
 					(unit 1)
 				)
@@ -9863,7 +9871,7 @@
 		)
 		(instances
 			(project "The Apple"
-				(path "/97f73776-6855-4d35-a67d-2c542a8ae74f"
+				(path "/65a76490-fb9a-4e40-a116-21343a510291/97f73776-6855-4d35-a67d-2c542a8ae74f"
 					(reference "C8")
 					(unit 1)
 				)
@@ -9937,7 +9945,7 @@
 		)
 		(instances
 			(project "The Apple"
-				(path "/97f73776-6855-4d35-a67d-2c542a8ae74f"
+				(path "/65a76490-fb9a-4e40-a116-21343a510291/97f73776-6855-4d35-a67d-2c542a8ae74f"
 					(reference "#PWR?")
 					(unit 1)
 				)
@@ -10011,7 +10019,7 @@
 		)
 		(instances
 			(project "The Apple"
-				(path "/97f73776-6855-4d35-a67d-2c542a8ae74f"
+				(path "/65a76490-fb9a-4e40-a116-21343a510291/97f73776-6855-4d35-a67d-2c542a8ae74f"
 					(reference "#PWR?")
 					(unit 1)
 				)
@@ -10085,7 +10093,7 @@
 		)
 		(instances
 			(project "The Apple"
-				(path "/97f73776-6855-4d35-a67d-2c542a8ae74f"
+				(path "/65a76490-fb9a-4e40-a116-21343a510291/97f73776-6855-4d35-a67d-2c542a8ae74f"
 					(reference "#PWR?")
 					(unit 1)
 				)
@@ -10200,7 +10208,7 @@
 		)
 		(instances
 			(project "The Apple"
-				(path "/97f73776-6855-4d35-a67d-2c542a8ae74f"
+				(path "/65a76490-fb9a-4e40-a116-21343a510291/97f73776-6855-4d35-a67d-2c542a8ae74f"
 					(reference "J4")
 					(unit 1)
 				)
@@ -10274,7 +10282,7 @@
 		)
 		(instances
 			(project "The Apple"
-				(path "/97f73776-6855-4d35-a67d-2c542a8ae74f"
+				(path "/65a76490-fb9a-4e40-a116-21343a510291/97f73776-6855-4d35-a67d-2c542a8ae74f"
 					(reference "#PWR?")
 					(unit 1)
 				)
@@ -10348,7 +10356,7 @@
 		)
 		(instances
 			(project "The Apple"
-				(path "/97f73776-6855-4d35-a67d-2c542a8ae74f"
+				(path "/65a76490-fb9a-4e40-a116-21343a510291/97f73776-6855-4d35-a67d-2c542a8ae74f"
 					(reference "#PWR?")
 					(unit 1)
 				)
@@ -10465,7 +10473,7 @@
 		)
 		(instances
 			(project "The Apple"
-				(path "/97f73776-6855-4d35-a67d-2c542a8ae74f"
+				(path "/65a76490-fb9a-4e40-a116-21343a510291/97f73776-6855-4d35-a67d-2c542a8ae74f"
 					(reference "R17")
 					(unit 1)
 				)
@@ -10539,7 +10547,7 @@
 		)
 		(instances
 			(project "The Apple"
-				(path "/97f73776-6855-4d35-a67d-2c542a8ae74f"
+				(path "/65a76490-fb9a-4e40-a116-21343a510291/97f73776-6855-4d35-a67d-2c542a8ae74f"
 					(reference "#PWR?")
 					(unit 1)
 				)
@@ -10656,7 +10664,7 @@
 		)
 		(instances
 			(project "The Apple"
-				(path "/97f73776-6855-4d35-a67d-2c542a8ae74f"
+				(path "/65a76490-fb9a-4e40-a116-21343a510291/97f73776-6855-4d35-a67d-2c542a8ae74f"
 					(reference "C35")
 					(unit 1)
 				)
@@ -10730,7 +10738,7 @@
 		)
 		(instances
 			(project "The Apple"
-				(path "/97f73776-6855-4d35-a67d-2c542a8ae74f"
+				(path "/65a76490-fb9a-4e40-a116-21343a510291/97f73776-6855-4d35-a67d-2c542a8ae74f"
 					(reference "#PWR?")
 					(unit 1)
 				)
@@ -10804,7 +10812,7 @@
 		)
 		(instances
 			(project "The Apple"
-				(path "/97f73776-6855-4d35-a67d-2c542a8ae74f"
+				(path "/65a76490-fb9a-4e40-a116-21343a510291/97f73776-6855-4d35-a67d-2c542a8ae74f"
 					(reference "#PWR?")
 					(unit 1)
 				)
@@ -10921,7 +10929,7 @@
 		)
 		(instances
 			(project "The Apple"
-				(path "/97f73776-6855-4d35-a67d-2c542a8ae74f"
+				(path "/65a76490-fb9a-4e40-a116-21343a510291/97f73776-6855-4d35-a67d-2c542a8ae74f"
 					(reference "R12")
 					(unit 1)
 				)
@@ -10995,7 +11003,7 @@
 		)
 		(instances
 			(project "The Apple"
-				(path "/97f73776-6855-4d35-a67d-2c542a8ae74f"
+				(path "/65a76490-fb9a-4e40-a116-21343a510291/97f73776-6855-4d35-a67d-2c542a8ae74f"
 					(reference "#PWR?")
 					(unit 1)
 				)
@@ -11112,7 +11120,7 @@
 		)
 		(instances
 			(project "The Apple"
-				(path "/97f73776-6855-4d35-a67d-2c542a8ae74f"
+				(path "/65a76490-fb9a-4e40-a116-21343a510291/97f73776-6855-4d35-a67d-2c542a8ae74f"
 					(reference "C36")
 					(unit 1)
 				)
@@ -11186,7 +11194,7 @@
 		)
 		(instances
 			(project "The Apple"
-				(path "/97f73776-6855-4d35-a67d-2c542a8ae74f"
+				(path "/65a76490-fb9a-4e40-a116-21343a510291/97f73776-6855-4d35-a67d-2c542a8ae74f"
 					(reference "#PWR?")
 					(unit 1)
 				)
@@ -11260,7 +11268,7 @@
 		)
 		(instances
 			(project "The Apple"
-				(path "/97f73776-6855-4d35-a67d-2c542a8ae74f"
+				(path "/65a76490-fb9a-4e40-a116-21343a510291/97f73776-6855-4d35-a67d-2c542a8ae74f"
 					(reference "#PWR?")
 					(unit 1)
 				)
@@ -11334,7 +11342,7 @@
 		)
 		(instances
 			(project "The Apple"
-				(path "/97f73776-6855-4d35-a67d-2c542a8ae74f"
+				(path "/65a76490-fb9a-4e40-a116-21343a510291/97f73776-6855-4d35-a67d-2c542a8ae74f"
 					(reference "#PWR?")
 					(unit 1)
 				)
@@ -11408,7 +11416,7 @@
 		)
 		(instances
 			(project "The Apple"
-				(path "/97f73776-6855-4d35-a67d-2c542a8ae74f"
+				(path "/65a76490-fb9a-4e40-a116-21343a510291/97f73776-6855-4d35-a67d-2c542a8ae74f"
 					(reference "#PWR?")
 					(unit 1)
 				)
@@ -11482,7 +11490,7 @@
 		)
 		(instances
 			(project "The Apple"
-				(path "/97f73776-6855-4d35-a67d-2c542a8ae74f"
+				(path "/65a76490-fb9a-4e40-a116-21343a510291/97f73776-6855-4d35-a67d-2c542a8ae74f"
 					(reference "#PWR?")
 					(unit 1)
 				)
@@ -11556,7 +11564,7 @@
 		)
 		(instances
 			(project "The Apple"
-				(path "/97f73776-6855-4d35-a67d-2c542a8ae74f"
+				(path "/65a76490-fb9a-4e40-a116-21343a510291/97f73776-6855-4d35-a67d-2c542a8ae74f"
 					(reference "#PWR?")
 					(unit 1)
 				)
@@ -11630,7 +11638,7 @@
 		)
 		(instances
 			(project "The Apple"
-				(path "/97f73776-6855-4d35-a67d-2c542a8ae74f"
+				(path "/65a76490-fb9a-4e40-a116-21343a510291/97f73776-6855-4d35-a67d-2c542a8ae74f"
 					(reference "#PWR?")
 					(unit 1)
 				)
@@ -11747,7 +11755,7 @@
 		)
 		(instances
 			(project "The Apple"
-				(path "/97f73776-6855-4d35-a67d-2c542a8ae74f"
+				(path "/65a76490-fb9a-4e40-a116-21343a510291/97f73776-6855-4d35-a67d-2c542a8ae74f"
 					(reference "C12")
 					(unit 1)
 				)
@@ -11864,16 +11872,11 @@
 		)
 		(instances
 			(project "The Apple"
-				(path "/97f73776-6855-4d35-a67d-2c542a8ae74f"
+				(path "/65a76490-fb9a-4e40-a116-21343a510291/97f73776-6855-4d35-a67d-2c542a8ae74f"
 					(reference "L2")
 					(unit 1)
 				)
 			)
-		)
-	)
-	(sheet_instances
-		(path "/"
-			(page "4")
 		)
 	)
 )

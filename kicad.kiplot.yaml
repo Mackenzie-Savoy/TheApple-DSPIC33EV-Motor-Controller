@@ -1,0 +1,193 @@
+# KiBot config, ported from waveshaper/h7s3l8-breakout.
+# Differences: KiCad default title block (no Waveshaper worksheet), BOM columns mapped to
+# this project's Altium-imported supplier fields, 3D origin taken from the board's drill/aux origin.
+kiplot:
+  version: 1
+
+preflight:
+  erc:
+    output: '%f-erc-${GIT_TAG}.%x'
+    logo: false
+    # Remove errors
+    filters:
+      - filter: 'Ignore conflicting power outputs (e.g., VSS/GND pins)'
+        error: 'pin_to_pin'
+      - filter: 'Ignore undriven power pins (e.g., missing PWR_FLAG)'
+        error: 'power_pin_not_driven'
+  drc:
+    output: '%f-drc-${GIT_TAG}.%x'
+    logo: false
+    filters:
+      # MNT1-MNT6 are on net SHLD with no copper between them by design: they are
+      # bonded to chassis through the metal enclosure / standoffs, not on the PCB.
+      # Only these SHLD mounting-hole ratsnest lines are ignored; any other
+      # unconnected item still fails the check.
+      - filter: 'SHLD mounting holes bonded through the enclosure'
+        error: 'unconnected_items'
+        regex: '\[SHLD\] of MNT\d'
+  set_text_variables:
+    - name: GIT_NAME
+      command: basename -s .git $(git config --get remote.origin.url)
+    - name: GIT_HASH
+      command: git rev-parse --short HEAD
+    - name: GIT_TAG
+      command: git describe --tags --exact-match 2>/dev/null || echo WIP
+    - name: GIT_DATE
+      command: git log -1 --date=short --pretty=format:"%ad"
+  check_zone_fills: true
+
+global:
+  hide_excluded: true
+  set_text_variables_before_output: true
+  invalidate_pcb_text_cache: 'no'
+  update_pcb_text_cache: 'yes'
+
+outputs:
+  - name: 'print_sch'
+    comment: 'Print schematic (PDF)'
+    type: 'pdf_sch_print'
+    options:
+      output: '%f-sch-${GIT_TAG}.%x'
+
+  - name: 'print_assembly'
+    comment: 'Print assembly drawings (PDF)'
+    type: 'pcb_print'
+    options:
+      output: '%f-assy-${GIT_TAG}.%x'
+      force_edge_cuts: true
+      dnf_filter: _kibom_dnf_Config
+      pages:
+        - layers: 'F.Fab'
+        - layers: 'B.Fab'
+
+  - name: 'print_fabrication'
+    comment: 'Print fabrication drawings (PDF)'
+    type: 'pcb_print'
+    options:
+      output: '%f-fab-${GIT_TAG}.%x'
+      force_edge_cuts: true
+      pages:
+        - sheet: 'Front Paste'
+          layers:
+          - 'F.Paste'
+          - 'User.Drawings'
+        - sheet: 'Front Silkscreen'
+          layers:
+          - 'F.Silkscreen'
+          - 'User.Drawings'
+        - sheet: 'Front Mask'
+          layers:
+          - 'F.Mask'
+          - 'User.Drawings'
+        - sheet: '%ln'
+          repeat_for_layer: 'F.Cu'
+          repeat_layers: 'copper'
+          layers:
+          - 'F.Cu'
+          - 'User.Drawings'
+        - sheet: 'Back Mask'
+          layers:
+          - 'B.Mask'
+          - 'User.Drawings'
+        - sheet: 'Back Silkscreen'
+          layers:
+          - 'B.Silkscreen'
+          - 'User.Drawings'
+        - sheet: 'Back Paste'
+          layers:
+          - 'B.Paste'
+          - 'User.Drawings'
+      dpi: 1200
+
+  - name: 'bom'
+    comment: 'Bill of materials (XLSX)'
+    type: 'bom'
+    options:
+      output: '%f-bom-${GIT_TAG}.%x'
+      parse_value: false
+      columns:
+        - 'Row'
+        - 'Reference'
+        - 'Quantity Per PCB'
+        - 'Value'
+        - 'Footprint'
+        - field: 'SUPPLIER 1'
+          name: 'Supplier'
+        - field: 'SUPPLIER PART NUMBER 1'
+          name: 'Supplier PN'
+        - 'Description'
+        - 'Datasheet'
+      # Not every symbol has a supplier PN, so group on value + footprint as well
+      # (grouping on the PN alone would lump all parts without one into a single line).
+      group_fields:
+        - 'Value'
+        - 'Footprint'
+        - 'SUPPLIER PART NUMBER 1'
+      format: 'XLSX'
+      xlsx:
+        title: 'Bill of Materials'
+        style: 'modern-red'
+        logo: false
+        max_col_width: 40
+        generate_dnf: false
+
+  - name: 'pnp'
+    comment: 'Pick and Place (CSV)'
+    type: 'position'
+    options:
+      output: '%f-pnp-${GIT_TAG}.%x'
+      format: 'CSV'
+      separate_files_for_front_and_back: false
+      exclude_filter: _kibom_dnf_Config
+      columns:
+        - id: 'Ref'
+          name: 'Designator'
+        - id: 'PosX'
+          name: 'Mid X'
+        - id: 'PosY'
+          name: 'Mid Y'
+        - id: 'Side'
+          name: 'Layer'
+        - id: 'Rot'
+          name: 'Rotation'
+
+  - name: 'gerbers'
+    comment: 'Gerbers for the board house'
+    type: gerber
+    options:
+      output: '%f-%i-${GIT_TAG}.%x'
+      subtract_mask_from_silk: true
+      gerber_job_file: '%f-%i-${GIT_TAG}.%x'
+
+    layers:
+      - 'copper'
+      - 'F.Paste'
+      - 'B.Paste'
+      - 'F.Mask'
+      - 'B.Mask'
+      - 'F.Silkscreen'
+      - 'B.Silkscreen'
+      - 'Edge.Cuts'
+
+  - name: 'drills'
+    comment: 'Excellon drills for the board house'
+    type: excellon
+    options:
+      output: '%f-%i-${GIT_TAG}.%x'
+      pth_and_npth_single_file: false
+
+  - name: '3d_model'
+    comment: '3D model for MCAD integration'
+    type: 'export_3d'
+    options:
+      # board's drill/aux origin = bottom-left corner (105.5626, 132.5626)
+      origin: 'drill'
+      output: '%f-${GIT_TAG}.%x'
+
+  - name: 'odb'
+    comment: 'Open Database++ for PCB fabrication and assembly'
+    type: 'odb'
+    options:
+      output: '%f-%i-${GIT_TAG}.%x'
+      dnf_filter: _kibom_dnf_Config
+      units: 'inches'
