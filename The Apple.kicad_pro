@@ -831,7 +831,8 @@
   ],
   "text_variables": {
     "AUTHOR": "Mackenzie Savoy",
-    "SHEETTOTAL": "6"
+    "SHEETTOTAL": "6",
+    "RELEASE_TAG": "N/A"
   },
   "tuning_profiles": {
     "meta": {

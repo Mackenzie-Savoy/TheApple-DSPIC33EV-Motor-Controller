@@ -66682,6 +66682,19 @@
 			)
 		)
 	)
+	(barcode
+		(at 152.5 121.6 0)
+		(layer "B.SilkS")
+		(size 7 7)
+		(text "${RELEASE_TAG}")
+		(text_height 1.27)
+		(type qr)
+		(ecc_level M)
+		(hide yes)
+		(knockout yes)
+		(margins 0.6 0.6)
+		(uuid "8b6f9bbe-f0e8-47cf-b4bb-f96eb29b040d")
+	)
 	(embedded_fonts no)
 	(embedded_files
 		(file
