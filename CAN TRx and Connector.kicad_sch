@@ -1251,18 +1251,6 @@
 			(embedded_fonts no)
 		)
 	)
-	(no_connect
-		(at 93.98 95.25)
-		(uuid "0a400151-047a-48ce-8f6f-77c1bd7ea732")
-	)
-	(no_connect
-		(at 187.96 90.17)
-		(uuid "232f76be-dc0c-4555-a9a4-d0c9a2b597f3")
-	)
-	(no_connect
-		(at 187.96 92.71)
-		(uuid "8388b0db-ad7f-4f6a-ae7a-a6a5eea09f20")
-	)
 	(junction
 		(at 170.18 87.63)
 		(diameter 0)
@@ -1286,6 +1274,18 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "930ca829-34ac-4dde-a9e7-316f23d14abf")
+	)
+	(no_connect
+		(at 93.98 95.25)
+		(uuid "0a400151-047a-48ce-8f6f-77c1bd7ea732")
+	)
+	(no_connect
+		(at 187.96 90.17)
+		(uuid "232f76be-dc0c-4555-a9a4-d0c9a2b597f3")
+	)
+	(no_connect
+		(at 187.96 92.71)
+		(uuid "8388b0db-ad7f-4f6a-ae7a-a6a5eea09f20")
 	)
 	(wire
 		(pts
@@ -1559,30 +1559,6 @@
 			)
 		)
 	)
-	(global_label "CAN_TX_ISO"
-		(shape passive)
-		(at 78.74 82.55 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "6b613a15-fd9d-43d4-9fb3-8c890f8056c3")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 78.74 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "CAN_n"
 		(shape passive)
 		(at 154.94 95.25 180)
@@ -1655,10 +1631,20 @@
 			)
 		)
 	)
-	(global_label "CAN_RX_ISO"
-		(shape passive)
+	(hierarchical_label "CAN_TX_ISO"
+		(shape input)
+		(at 78.74 82.55 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6b613a15-fd9d-43d4-9fb3-8c890f8056c3")
+	)
+	(hierarchical_label "CAN_RX_ISO"
+		(shape output)
 		(at 78.74 85.09 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1666,18 +1652,6 @@
 			(justify left)
 		)
 		(uuid "ed218039-ca24-4bbc-8de2-a2fe625aa19d")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 78.74 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
 	)
 	(symbol
 		(lib_id "The Apple-altium-import:CGND_POWER_GROUND")

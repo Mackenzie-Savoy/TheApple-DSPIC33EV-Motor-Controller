@@ -1553,6 +1553,16 @@
 	)
 	(wire
 		(pts
+			(xy 40.64 25.4) (xy 45.72 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a4ac2616-6da4-4cc1-8b68-50e1415f0052")
+	)
+	(wire
+		(pts
 			(xy 48.26 158.75) (xy 31.75 158.75)
 		)
 		(stroke
@@ -1745,54 +1755,6 @@
 			)
 		)
 	)
-	(global_label "PHASE_A"
-		(shape passive)
-		(at 144.78 140.97 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "0f88f2fa-c61c-4362-b0e6-ebfdfe1045bd")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 144.78 140.97 180)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "PWM3L"
-		(shape passive)
-		(at 90.17 179.07 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "3301f24b-4186-4922-b805-159d1f04055a")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 90.17 179.07 180)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "GATE_C_H"
 		(shape passive)
 		(at 203.2 151.13 180)
@@ -1806,54 +1768,6 @@
 		(uuid "34898503-1ab2-4c14-87d8-34907959f00d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 203.2 151.13 180)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "PWM3H"
-		(shape passive)
-		(at 91.44 168.91 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "3e2bc704-7bef-43b4-a418-cc979f3d41b1")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 91.44 168.91 180)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "PWM1L"
-		(shape passive)
-		(at 91.44 138.43 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "49647fa5-c223-4d8f-98a7-f09919879951")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 91.44 138.43 180)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1961,30 +1875,6 @@
 			)
 		)
 	)
-	(global_label "PHASE_B"
-		(shape passive)
-		(at 175.26 140.97 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "ae3f808d-0117-48bd-b4f6-9e643e011d76")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 175.26 140.97 180)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "HALLC"
 		(shape passive)
 		(at 48.26 138.43 180)
@@ -1998,30 +1888,6 @@
 		(uuid "bdae53d9-b2fd-4882-b47b-d7ee2de7f271")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 48.26 138.43 180)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "PWM2H"
-		(shape passive)
-		(at 90.17 148.59 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "c283216e-673e-47e3-ab06-0a280243e981")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 90.17 148.59 180)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2105,54 +1971,6 @@
 			)
 		)
 	)
-	(global_label "PWM2L"
-		(shape passive)
-		(at 91.44 158.75 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "cfcab2a7-8d13-468d-a3ca-4d7539ecbaa0")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 91.44 158.75 180)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "PWM1H"
-		(shape passive)
-		(at 91.44 128.27 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "d1dc1168-5d45-48e3-ab09-93b0619e70bc")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 91.44 128.27 180)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "GATE_C_L"
 		(shape passive)
 		(at 203.2 161.29 180)
@@ -2166,30 +1984,6 @@
 		(uuid "d99994a2-fb18-4a47-be89-5c2e352125aa")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 203.2 161.29 180)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "PHASE_C"
-		(shape passive)
-		(at 203.2 140.97 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "e2695867-0a8b-46d3-94bd-bf8922a333c7")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 203.2 140.97 180)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2222,6 +2016,190 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(hierarchical_label "PHASE_A"
+		(shape input)
+		(at 144.78 140.97 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0f88f2fa-c61c-4362-b0e6-ebfdfe1045bd")
+	)
+	(hierarchical_label "PWM3L"
+		(shape input)
+		(at 90.17 179.07 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3301f24b-4186-4922-b805-159d1f04055a")
+	)
+	(hierarchical_label "PWM3H"
+		(shape input)
+		(at 91.44 168.91 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3e2bc704-7bef-43b4-a418-cc979f3d41b1")
+	)
+	(hierarchical_label "PWM1L"
+		(shape input)
+		(at 91.44 138.43 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "49647fa5-c223-4d8f-98a7-f09919879951")
+	)
+	(hierarchical_label "PHASE_B"
+		(shape input)
+		(at 175.26 140.97 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ae3f808d-0117-48bd-b4f6-9e643e011d76")
+	)
+	(hierarchical_label "VBRIDGE+"
+		(shape output)
+		(at 40.64 25.4 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c1e3c88d-78a7-4e0e-8045-4edc34f72d40")
+	)
+	(hierarchical_label "PWM2H"
+		(shape input)
+		(at 90.17 148.59 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c283216e-673e-47e3-ab06-0a280243e981")
+	)
+	(hierarchical_label "PWM2L"
+		(shape input)
+		(at 91.44 158.75 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "cfcab2a7-8d13-468d-a3ca-4d7539ecbaa0")
+	)
+	(hierarchical_label "PWM1H"
+		(shape input)
+		(at 91.44 128.27 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d1dc1168-5d45-48e3-ab09-93b0619e70bc")
+	)
+	(hierarchical_label "PHASE_C"
+		(shape input)
+		(at 203.2 140.97 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e2695867-0a8b-46d3-94bd-bf8922a333c7")
+	)
+	(symbol
+		(lib_id "The Apple-altium-import:VBRIDGE+_BAR")
+		(at 45.72 25.4 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "010c7938-65c6-4b6d-9f76-719daa2bab34")
+		(property "Reference" "#PWR?"
+			(at 45.72 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VBRIDGE+"
+			(at 45.72 21.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 45.72 25.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 45.72 25.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 45.72 25.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin ""
+			(uuid "44a7fb1e-eaa3-4bdd-a63f-569f6b4286dd")
+		)
+		(instances
+			(project "The Apple"
+				(path "/65a76490-fb9a-4e40-a116-21343a510291/61c6bcdd-f3b4-4b3c-bdcb-6b7c16510db8"
+					(reference "#PWR?")
+					(unit 1)
+				)
 			)
 		)
 	)

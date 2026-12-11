@@ -908,18 +908,6 @@
 			(embedded_fonts no)
 		)
 	)
-	(no_connect
-		(at 92.71 85.09)
-		(uuid "539c34f1-edce-4523-ba90-0c7ddde6cbee")
-	)
-	(no_connect
-		(at 179.07 87.63)
-		(uuid "bf6ba2d1-3b25-48c6-a609-2b01cfd249b2")
-	)
-	(no_connect
-		(at 92.71 125.73)
-		(uuid "953a20d6-16bd-4739-8cc5-0ca51e7d0060")
-	)
 	(junction
 		(at 227.33 90.17)
 		(diameter 0)
@@ -979,6 +967,18 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e476524c-6a85-49c2-abb1-89555349f016")
+	)
+	(no_connect
+		(at 92.71 85.09)
+		(uuid "539c34f1-edce-4523-ba90-0c7ddde6cbee")
+	)
+	(no_connect
+		(at 92.71 125.73)
+		(uuid "953a20d6-16bd-4739-8cc5-0ca51e7d0060")
+	)
+	(no_connect
+		(at 179.07 87.63)
+		(uuid "bf6ba2d1-3b25-48c6-a609-2b01cfd249b2")
 	)
 	(wire
 		(pts
@@ -1340,54 +1340,6 @@
 		)
 		(uuid "e5bb3bb2-7dd7-46c0-88d3-26a3b83651c9")
 	)
-	(global_label "IC"
-		(shape passive)
-		(at 138.43 125.73 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "3490e7e5-ca01-4aff-b3c5-72e199d7592e")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 138.43 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "PHASE_A"
-		(shape passive)
-		(at 80.01 74.93 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "3502210a-2f2d-4bce-a444-ce74c3eb372f")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 80.01 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "VREF"
 		(shape passive)
 		(at 153.67 87.63 0)
@@ -1436,102 +1388,6 @@
 			)
 		)
 	)
-	(global_label "MOTOR_C"
-		(shape passive)
-		(at 80.01 130.81 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "ab83103b-9c98-495e-b488-79d6a50f57d5")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 80.01 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "MOTOR_A"
-		(shape passive)
-		(at 82.55 90.17 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "bc1b1efc-63ae-4f5e-a80b-33dd268099eb")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 82.55 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "IA"
-		(shape passive)
-		(at 140.97 85.09 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "c260472d-2966-4eb3-a439-d88d7bdff9f0")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 140.97 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "PHASE_C"
-		(shape passive)
-		(at 80.01 118.11 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "cdb077a2-efcf-4ff6-a9cd-116e140260a5")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 80.01 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "VREF"
 		(shape passive)
 		(at 153.67 128.27 0)
@@ -1555,6 +1411,72 @@
 				(justify left)
 			)
 		)
+	)
+	(hierarchical_label "IC"
+		(shape output)
+		(at 138.43 125.73 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3490e7e5-ca01-4aff-b3c5-72e199d7592e")
+	)
+	(hierarchical_label "PHASE_A"
+		(shape input)
+		(at 80.01 74.93 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3502210a-2f2d-4bce-a444-ce74c3eb372f")
+	)
+	(hierarchical_label "MOTOR_C"
+		(shape output)
+		(at 80.01 130.81 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ab83103b-9c98-495e-b488-79d6a50f57d5")
+	)
+	(hierarchical_label "MOTOR_A"
+		(shape output)
+		(at 82.55 90.17 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "bc1b1efc-63ae-4f5e-a80b-33dd268099eb")
+	)
+	(hierarchical_label "IA"
+		(shape output)
+		(at 140.97 85.09 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c260472d-2966-4eb3-a439-d88d7bdff9f0")
+	)
+	(hierarchical_label "PHASE_C"
+		(shape input)
+		(at 80.01 118.11 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "cdb077a2-efcf-4ff6-a9cd-116e140260a5")
 	)
 	(symbol
 		(lib_id "The Apple-altium-import:AVDD+_BAR")

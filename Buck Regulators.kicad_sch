@@ -4241,6 +4241,16 @@
 	)
 	(wire
 		(pts
+			(xy 30.48 27.94) (xy 35.56 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a08eaf49-19bd-450b-9460-cc396ba59a5d")
+	)
+	(wire
+		(pts
 			(xy 154.94 113.03) (xy 158.75 113.03)
 		)
 		(stroke
@@ -4371,6 +4381,16 @@
 	)
 	(wire
 		(pts
+			(xy 30.48 38.1) (xy 35.56 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f080eaff-fb27-4bda-95e6-c0fb8b7c5374")
+	)
+	(wire
+		(pts
 			(xy 93.98 118.11) (xy 101.6 118.11)
 		)
 		(stroke
@@ -4398,6 +4418,197 @@
 			(type default)
 		)
 		(uuid "fc583f7f-c4e1-41b1-b7c9-5037a784614c")
+	)
+	(wire
+		(pts
+			(xy 30.48 33.02) (xy 35.56 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff703249-5786-4e3c-9e9d-637312c918ba")
+	)
+	(hierarchical_label "VBRIDGE+"
+		(shape input)
+		(at 30.48 27.94 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6c20c30f-b801-40e8-a74c-e106c40e9a2d")
+	)
+	(hierarchical_label "VGATE+"
+		(shape output)
+		(at 30.48 38.1 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d196428f-5311-48c6-9cd9-5a1aa156517d")
+	)
+	(hierarchical_label "VMCU+"
+		(shape output)
+		(at 30.48 33.02 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e3784a7f-4794-4f94-ad36-48dff33bf2a3")
+	)
+	(symbol
+		(lib_id "The Apple-altium-import:VGATE+_BAR")
+		(at 35.56 38.1 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "053636fe-2436-449d-b59a-a1880fd3398a")
+		(property "Reference" "#PWR?"
+			(at 35.56 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VGATE+"
+			(at 35.56 34.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 35.56 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 35.56 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 35.56 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin ""
+			(uuid "92e59fee-3816-4818-9935-8746136ac722")
+		)
+		(instances
+			(project "The Apple"
+				(path "/65a76490-fb9a-4e40-a116-21343a510291/f69b7f42-6e0f-4882-9f51-2c909fbe452e"
+					(reference "#PWR?")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "The Apple-altium-import:VBRIDGE+_BAR")
+		(at 35.56 27.94 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "06c1d942-adfd-4945-b8e2-9ebcb1cf6e77")
+		(property "Reference" "#PWR?"
+			(at 35.56 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VBRIDGE+"
+			(at 35.56 24.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 35.56 27.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 35.56 27.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 35.56 27.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin ""
+			(uuid "73f33363-b850-46a0-94e5-fed80f64a27b")
+		)
+		(instances
+			(project "The Apple"
+				(path "/65a76490-fb9a-4e40-a116-21343a510291/f69b7f42-6e0f-4882-9f51-2c909fbe452e"
+					(reference "#PWR?")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "The Apple-altium-import:DGND_POWER_GROUND")
@@ -7440,6 +7651,80 @@
 		)
 	)
 	(symbol
+		(lib_id "The Apple-altium-import:VMCU+_BAR")
+		(at 35.56 33.02 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ddaeb311-add8-461f-942c-2b80c0ed4ff1")
+		(property "Reference" "#PWR?"
+			(at 35.56 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VMCU+"
+			(at 35.56 29.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 35.56 33.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 35.56 33.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 35.56 33.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin ""
+			(uuid "38f55bad-9e53-4ca3-9642-dd15994dd1ab")
+		)
+		(instances
+			(project "The Apple"
+				(path "/65a76490-fb9a-4e40-a116-21343a510291/f69b7f42-6e0f-4882-9f51-2c909fbe452e"
+					(reference "#PWR?")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "SCHLIB:LB2012T680K")
 		(at 147.32 113.03 0)
 		(unit 1)
@@ -8110,5 +8395,4 @@
 			)
 		)
 	)
-	(embedded_fonts no)
 )
