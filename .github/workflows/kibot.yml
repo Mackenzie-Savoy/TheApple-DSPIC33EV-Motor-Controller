@@ -108,6 +108,41 @@ jobs:
           name: ${{ matrix.dir }}
           path: ${{ matrix.dir }}/
 
+  docs:
+    # README images: 3D renders + schematic SVGs, committed to docs/img on main
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    needs: rules-check
+    runs-on: ubuntu-latest
+    container: ghcr.io/inti-cmnb/kicad10_auto_full:latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          submodules: recursive
+      - name: Prepare container
+        run: |
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
+          mkdir -p /root/.cache/kicad/10.0/embed/ "$HOME/.cache/kicad/10.0/embed/"
+      - name: Set RELEASE_TAG (QR code on bottom silkscreen)
+        run: python3 .github/scripts/set_release_tag.py
+      - name: Render README images
+        run: |
+          rm -rf docs/img
+          kibot -d docs/img -s drc,erc render_top render_bottom sch_svg
+          python3 .github/scripts/readme_images.py docs/img
+      - name: Commit images
+        run: |
+          # images only: keep the CI edits to the project/board out of the commit
+          git checkout -- '*.kicad_pro' '*.kicad_pcb'
+          git add -A docs/img
+          if git diff --cached --quiet; then echo "README images unchanged"; exit 0; fi
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -m "docs: update README images"
+          git pull --rebase origin main
+          git push origin HEAD:main
+
   release:
     if: startsWith(github.ref, 'refs/tags/')
     needs: [rules-check, generate]

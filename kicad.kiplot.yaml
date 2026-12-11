@@ -191,3 +191,36 @@ outputs:
       output: '%f-%i-${GIT_TAG}.%x'
       dnf_filter: _kibom_dnf_Config
       units: 'inches'
+
+  # README images (docs/img): generated on main by the 'docs' job
+  - name: 'render_top'
+    comment: '3D render, top (README)'
+    type: 'render_3d'
+    run_by_default: false
+    options:
+      output: 'board-top.%x'
+      view: 'top'
+      ray_tracing: true
+      auto_crop: true
+      width: 1600
+      height: 1000
+
+  - name: 'render_bottom'
+    comment: '3D render, bottom (README)'
+    type: 'render_3d'
+    run_by_default: false
+    options:
+      output: 'board-bottom.%x'
+      view: 'bottom'
+      ray_tracing: true
+      auto_crop: true
+      width: 1600
+      height: 1000
+
+  - name: 'sch_svg'
+    comment: 'Schematic sheets as SVG (README)'
+    type: 'svg_sch_print'
+    run_by_default: false
+    dir: 'sch'
+    options:
+      background_color: true
